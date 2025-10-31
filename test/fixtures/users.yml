@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  phone_number: MyString
+  name: MyString
+  email: MyString
+  otp_code: MyString
+  otp_expires_at: 2025-10-30 12:16:21
+  is_admin: false
+
+two:
+  phone_number: MyString
+  name: MyString
+  email: MyString
+  otp_code: MyString
+  otp_expires_at: 2025-10-30 12:16:21
+  is_admin: false

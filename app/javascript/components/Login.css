@@ -1,0 +1,105 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center; /* Center vertically now */
+    height: 100vh;
+    background-color: #f5f7fa;
+    font-family: "Inter", sans-serif;
+}
+
+.login-content {
+    text-align: center;
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    height: 80vh;
+}
+
+.login-welcome {
+    font-size: 2rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.login-subtitle {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.login-box {
+    background-color: #f2f2f2; /* very light grey */
+    border-radius: 12px;
+    padding: 25px 20px;
+    margin-bottom: 40px;
+}
+
+.login-box h2 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #000;
+}
+
+.login-box p {
+    color: #555;
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+.login-form {
+    text-align: left;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.login-label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.login-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-bottom: 20px;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.login-input:focus {
+    border-color: #2d4ec7;
+}
+
+.login-button {
+    width: 100%;
+    background-color: #2d4ec7;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 300px;
+}
+
+.login-button:hover {
+    background-color: #233da8;
+}
+
+.error-text{
+    color: red;
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
